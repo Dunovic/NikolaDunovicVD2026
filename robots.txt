@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+User-agent: PerplexityBot
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://dunovic.github.io/NikolaDunovicVD2026/sitemap.xml

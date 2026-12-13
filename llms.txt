@@ -1,0 +1,8 @@
+# MTU – studentski vodič
+
+> Nezvanični edukativni sajt. Autor: Nikola Dunović, VD35/18.
+
+## Stranice
+- [Početna](https://dunovic.github.io/NikolaDunovicVD2026/)
+- [Avionski motori](https://dunovic.github.io/NikolaDunovicVD2026/motori.html)
+- [MTU Srbija](https://dunovic.github.io/NikolaDunovicVD2026/mtu-srbija.html)
